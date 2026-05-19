@@ -23,6 +23,6 @@ public class ReviewServices implements CommandLineRunner {
                 .rating(4.5)
                 .build();
         reviewRepositories.save(r);
-        System.out.println("Review Service has been saved successfully...");
+        System.out.println("Review Service has been saved successfully..."+r);
     }
 }
