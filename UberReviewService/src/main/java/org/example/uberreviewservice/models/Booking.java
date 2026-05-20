@@ -13,7 +13,7 @@ import java.util.Date;
 @Setter
 public class Booking extends BaseModel {
     @OneToOne(cascade = {CascadeType.PERSIST,CascadeType.REMOVE})
-    private Review driverReview;
+    private Review review;
 
     @Enumerated(value = EnumType.STRING)
     private BookingStatus bookingStatus;
@@ -26,4 +26,9 @@ public class Booking extends BaseModel {
 
     private Long totalDistance;
 
+    @ManyToOne
+    private Driver driver;
+
+    @ManyToOne
+    private Passenger passenger;
 }

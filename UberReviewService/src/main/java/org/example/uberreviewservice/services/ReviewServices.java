@@ -30,7 +30,7 @@ public class ReviewServices implements CommandLineRunner {
 //                .rating(4.5)
 //                .build();
 //        Booking b = Booking.builder()
-//                    .driverReview(r)
+//                    .review(r)
 //                    .endTime(new Date())
 //                    .build();
 //        bookingRepository.save(b);
